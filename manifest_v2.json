@@ -1,0 +1,58 @@
+{
+  "item": {
+    "id": "icu.wangchen.fatfish",
+    "restype": "quick_app",
+    "name": "大肥鱼",
+    "description": "网上爆火的大肥鱼最近你的手环了。\n《大肥鱼》是一款小米手环 11 手环宠物养成快应用。一只傲娇爱卖萌的肥美鲸鱼住进你的手环，你每天给它喂食、陪它玩、哄它睡觉",
+    "preview": [
+      "media/cb669fe5-9a5d-44e9-ab1e-b160f0661c5b.png",
+      "media/e9a464a9-192b-4927-8945-c39c948006ac.png",
+      "media/Vela_Virtual_Device-2026-12-24-23-27-07.png"
+    ],
+    "icon": "media/图标-方形满幅-人鱼女仆抱饭碗-1024x1024.webp",
+    "cover": "media/c412ab48-f0d0-4934-b539-ee322e1df844.webp",
+    "author": [
+      {
+        "name": "bandbbs_4563345",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电",
+      "url": "https://ifdian.net/item/70620e00d5ce11f1b5bc52540083324c",
+      "icon": "download-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "76.8.1",
+      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
+      "versionCode": 106
+    },
+    "xmb10nfc": {
+      "version": "76.8.1",
+      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
+      "versionCode": 106
+    },
+    "xmb11": {
+      "version": "76.8.1",
+      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
+      "versionCode": 106
+    },
+    "xmb11nfc": {
+      "version": "76.8.1",
+      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
+      "versionCode": 106
+    },
+    "xmrw6": {
+      "version": "77.0",
+      "file_name": "downloads/icu.wangchen.fatfish.debug.77.0.rpk",
+      "versionCode": 108
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}

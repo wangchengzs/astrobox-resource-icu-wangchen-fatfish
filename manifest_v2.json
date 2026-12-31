@@ -48,8 +48,18 @@
     },
     "xmrw6": {
       "version": "77.1",
-      "file_name": "downloads/大肥鱼-红米WATCH6-v77.1.rpk",
+      "file_name": "downloads/icu.wangchen.fatfish.release.77.1.rpk",
       "versionCode": 110
+    },
+    "xmb9p": {
+      "version": "76.9.1",
+      "file_name": "downloads/icu.wangchen.fatfish.release.76.9.1.rpk",
+      "versionCode": 109
+    },
+    "xmb10p": {
+      "version": "76.9.1",
+      "file_name": "downloads/icu.wangchen.fatfish.release.76.9.1.rpk",
+      "versionCode": 109
     }
   },
   "ext": {

@@ -3,7 +3,7 @@
     "id": "icu.wangchen.fatfish",
     "restype": "quick_app",
     "name": "大肥鱼",
-    "description": "网上爆火的大肥鱼住近你的手环了。\n《大肥鱼》是一款小米手环宠物养成快应用。一只傲娇爱卖萌的大肥鱼住进你的手环，你每天给它喂食、陪它玩、哄它睡觉，18套动画等你来解锁（注初始只有6套动作，剩余12套随亲密度解锁而解锁）\n目前适配小米手环10，小米手环11，以及红米6",
+    "description": "网上爆火的大肥鱼住近你的手环了。\n《大肥鱼》是一款小米手环宠物养成快应用。一只傲娇爱卖萌的大肥鱼住进你的手环，你每天给它喂食、陪它玩、哄它睡觉，18套动画等你来解锁（注初始只有6套动作，剩余12套随亲密度解锁而解锁）\n目前适配小米手环10，小米手环11，红米6，小米10Pro，小米9pro",
     "preview": [
       "media/cb669fe5-9a5d-44e9-ab1e-b160f0661c5b.png",
       "media/e9a464a9-192b-4927-8945-c39c948006ac.png",
@@ -27,29 +27,29 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "76.8.1",
-      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
-      "versionCode": 106
+      "version": "76.9.0",
+      "file_name": "downloads/大肥鱼-小米手环10和11-正圆版.rpk",
+      "versionCode": 107
     },
     "xmb10nfc": {
-      "version": "76.8.1",
-      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
-      "versionCode": 106
+      "version": "76.9.0",
+      "file_name": "downloads/大肥鱼-小米手环10和11-正圆版.rpk",
+      "versionCode": 107
     },
     "xmb11": {
-      "version": "76.8.1",
-      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
-      "versionCode": 106
+      "version": "76.9.0",
+      "file_name": "downloads/大肥鱼-小米手环10和11-正圆版.rpk",
+      "versionCode": 107
     },
     "xmb11nfc": {
-      "version": "76.8.1",
-      "file_name": "downloads/icu.wangchen.fatfish.debug.76.8.1.rpk",
-      "versionCode": 106
+      "version": "76.9.0",
+      "file_name": "downloads/大肥鱼-小米手环10和11-正圆版.rpk",
+      "versionCode": 107
     },
     "xmrw6": {
-      "version": "77.0",
-      "file_name": "downloads/icu.wangchen.fatfish.debug.77.0.rpk",
-      "versionCode": 108
+      "version": "77.1",
+      "file_name": "downloads/大肥鱼-红米WATCH6-v77.1.rpk",
+      "versionCode": 110
     }
   },
   "ext": {
